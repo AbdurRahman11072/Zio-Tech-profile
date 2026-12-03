@@ -15,14 +15,14 @@ interface AiCircuitOverlayProps {
 export function AiCircuitOverlay({ paths, junctions }: AiCircuitOverlayProps) {
   return (
     <>
-      <svg className="absolute inset-0 w-full h-full pointer-events-none z-10 hidden lg:block overflow-visible">
+      <svg className="absolute inset-0 w-full h-full pointer-events-none z-10 hidden lg:block overflow-visible text-[#103A5E]/22 dark:text-[#5EC2F0]/24">
         {/* Base Circuit Connector Lines */}
         {paths.map((p, idx) => (
           <path
             key={`base-${idx}`}
             d={p}
             fill="none"
-            stroke="rgba(94, 194, 240, 0.24)"
+            stroke="currentColor"
             strokeWidth="1.5"
           />
         ))}

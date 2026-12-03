@@ -41,7 +41,7 @@ export function SpecialistCard({ specialist, index }: SpecialistCardProps) {
         delay: delay,
         ease: [0.21, 1.02, 0.47, 0.98],
       }}
-      className="relative rounded-2xl overflow-hidden group aspect-[4/5] bg-[#0C1A29] border border-[#5EC2F0]/18 hover:border-[#06B6D4]/50 transition-all duration-300 shadow-[0_16px_44px_rgba(3,9,18,0.65)]"
+      className="relative rounded-2xl overflow-hidden group aspect-[4/5] bg-[#E8F1F8] dark:bg-[#0C1A29] border border-[#103A5E]/14 dark:border-[#5EC2F0]/18 hover:border-[#0587CA]/50 dark:hover:border-[#06B6D4]/50 transition-all duration-300 shadow-[0_14px_38px_rgba(16,58,94,0.14)] dark:shadow-[0_16px_44px_rgba(3,9,18,0.65)]"
     >
       {/* Portrait Image */}
       <div className="w-full h-full relative">

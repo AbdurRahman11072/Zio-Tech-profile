@@ -27,9 +27,9 @@ export function BlogAuthorBio({ author }: BlogAuthorBioProps) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-40px" }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="flex items-stretch overflow-hidden rounded-2xl bg-[#0C1A29] border border-[#5EC2F0]/18 shadow-[0_8px_28px_rgba(3,9,18,0.45)] text-left"
+          className="flex items-stretch overflow-hidden rounded-2xl bg-white dark:bg-[#0C1A29] border border-[#103A5E]/14 dark:border-[#5EC2F0]/18 shadow-[0_10px_28px_rgba(16,58,94,0.08)] dark:shadow-[0_8px_28px_rgba(3,9,18,0.45)] text-left"
         >
-          <div className="relative w-[30%] min-w-24 max-w-52 shrink-0 bg-[#07111F]">
+          <div className="relative w-[30%] min-w-24 max-w-52 shrink-0 bg-[#EEF4F9] dark:bg-[#07111F]">
             <Image
               src={author.image}
               alt={author.name}
@@ -42,13 +42,13 @@ export function BlogAuthorBio({ author }: BlogAuthorBioProps) {
           <div className="flex min-w-0 flex-1 flex-col justify-center gap-3 p-5 sm:p-6 lg:p-8">
             <div className="flex items-start justify-between gap-3">
               <div className="min-w-0">
-                <span className="text-[#06B6D4] font-mono text-xs font-semibold uppercase tracking-wider">
+                <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-xs font-semibold uppercase tracking-wider">
                   Written By
                 </span>
-                <h3 className="text-xl font-display font-bold text-white tracking-tight">
+                <h3 className="text-xl font-display font-bold text-foreground tracking-tight">
                   {author.name}
                 </h3>
-                <p className="text-[#5EC2F0] text-xs sm:text-sm font-medium">
+                <p className="text-[#0587CA] dark:text-[#5EC2F0] text-xs sm:text-sm font-medium">
                   {author.role} at ZIO TECH LIMITED
                 </p>
               </div>
@@ -59,7 +59,7 @@ export function BlogAuthorBio({ author }: BlogAuthorBioProps) {
                     href={author.socials.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#132338] text-slate-300 transition-colors hover:bg-primary hover:text-white"
+                    className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#EEF4F9] dark:bg-[#132338] text-[#334155] dark:text-slate-300 transition-colors hover:bg-primary hover:text-white"
                     aria-label={`${author.name} LinkedIn Profile`}
                   >
                     <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
@@ -71,7 +71,7 @@ export function BlogAuthorBio({ author }: BlogAuthorBioProps) {
                   href={author.socials?.website ?? "https://ziotechnology.net"}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#132338] text-slate-300 transition-colors hover:bg-primary hover:text-white"
+                  className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#EEF4F9] dark:bg-[#132338] text-[#334155] dark:text-slate-300 transition-colors hover:bg-primary hover:text-white"
                   aria-label="ZIO TECH LIMITED Website"
                 >
                   <Globe className="h-4 w-4" />
@@ -79,7 +79,7 @@ export function BlogAuthorBio({ author }: BlogAuthorBioProps) {
               </div>
             </div>
 
-            <p className="text-slate-300 text-sm leading-relaxed font-normal max-w-[480px]">
+            <p className="text-[#475569] dark:text-slate-300 text-sm leading-relaxed font-normal max-w-[480px]">
               {author.bio ||
                 "Engineering secure, resilient software, cloud, and telecommunications platforms at ZIO TECH LIMITED."}
             </p>

@@ -82,19 +82,19 @@ export function ClientTestimonialsSection() {
     >
       {/* Background Subtle Ambience & Grid Lines */}
       <div className="absolute inset-0 max-w-7xl mx-auto pointer-events-none z-0">
-        <div className="absolute left-0 top-0 bottom-0 w-px bg-[#5EC2F0]/[0.12]" />
-        <div className="absolute right-0 top-0 bottom-0 w-px bg-[#5EC2F0]/[0.12]" />
+        <div className="absolute left-0 top-0 bottom-0 w-px bg-[#103A5E]/[0.11] dark:bg-[#5EC2F0]/[0.12]" />
+        <div className="absolute right-0 top-0 bottom-0 w-px bg-[#103A5E]/[0.11] dark:bg-[#5EC2F0]/[0.12]" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[380px] bg-[#06B6D4]/[0.06] rounded-full blur-[140px] pointer-events-none" />
       </div>
 
       {/* Header Container */}
       <div className="max-w-4xl w-full mx-auto px-6 flex flex-col items-center text-center mb-10 sm:mb-12 relative z-10">
-        <span className="text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-3">
+        <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-3">
           [ client_feedback.log ]
         </span>
-        <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display font-bold text-white tracking-tight leading-tight">
+        <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display font-bold text-foreground tracking-tight leading-tight">
           What Our Clients Say About{" "}
-          <span className="font-serif italic font-normal text-[#5EC2F0]">
+          <span className="font-serif italic font-normal text-[#0587CA] dark:text-[#5EC2F0]">
             Working with ZIO TECH
           </span>
         </h2>
@@ -157,7 +157,7 @@ export function ClientTestimonialsSection() {
             type="button"
             onClick={() => paginate(-1)}
             aria-label="Previous testimonial"
-            className="w-10 h-10 rounded-full bg-[#0C1A29] border border-[#5EC2F0]/25 hover:border-[#06B6D4] text-slate-200 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+            className="w-10 h-10 rounded-full bg-white dark:bg-[#0C1A29] border border-[#103A5E]/18 dark:border-[#5EC2F0]/25 hover:border-[#0587CA] dark:hover:border-[#06B6D4] text-[#103A5E] dark:text-slate-200 hover:text-[#0587CA] dark:hover:text-white flex items-center justify-center transition-colors cursor-pointer shadow-xs dark:shadow-none"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
@@ -172,7 +172,7 @@ export function ClientTestimonialsSection() {
                 className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
                   idx === currentIndex
                     ? "w-8 bg-[#0587CA]"
-                    : "w-2.5 bg-slate-600 hover:bg-slate-400"
+                    : "w-2.5 bg-slate-300 dark:bg-slate-600 hover:bg-slate-400"
                 }`}
               />
             ))}
@@ -182,7 +182,7 @@ export function ClientTestimonialsSection() {
             type="button"
             onClick={() => paginate(1)}
             aria-label="Next testimonial"
-            className="w-10 h-10 rounded-full bg-[#0C1A29] border border-[#5EC2F0]/25 hover:border-[#06B6D4] text-slate-200 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+            className="w-10 h-10 rounded-full bg-white dark:bg-[#0C1A29] border border-[#103A5E]/18 dark:border-[#5EC2F0]/25 hover:border-[#0587CA] dark:hover:border-[#06B6D4] text-[#103A5E] dark:text-slate-200 hover:text-[#0587CA] dark:hover:text-white flex items-center justify-center transition-colors cursor-pointer shadow-xs dark:shadow-none"
           >
             <ChevronRight className="w-5 h-5" />
           </button>

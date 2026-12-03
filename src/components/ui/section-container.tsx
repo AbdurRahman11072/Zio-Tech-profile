@@ -1,7 +1,7 @@
 import React from "react";
 
 export function GridSpark({
-  className = "w-6 h-6 text-[#5EC2F0]/45",
+  className = "w-6 h-6 text-[#103A5E]/30 dark:text-[#5EC2F0]/45",
 }: {
   className?: string;
 }) {
@@ -55,13 +55,13 @@ export function SectionContainer({
       {backgroundContent}
 
       {showTopBorder && (
-        <div className="w-full h-px bg-[#5EC2F0]/[0.14] absolute top-0 inset-x-0 pointer-events-none z-10" />
+        <div className="w-full h-px bg-[#103A5E]/[0.11] dark:bg-[#5EC2F0]/[0.14] absolute top-0 inset-x-0 pointer-events-none z-10" />
       )}
 
       <div className="relative w-full max-w-7xl mx-auto">
         {showVerticalBorders && (
           <div
-            className={`absolute left-0 w-px bg-[#5EC2F0]/[0.14] pointer-events-none z-10 ${
+            className={`absolute left-0 w-px bg-[#103A5E]/[0.11] dark:bg-[#5EC2F0]/[0.14] pointer-events-none z-10 ${
               extendTopBorder
                 ? "-top-36 sm:-top-44 md:-top-52 bottom-0"
                 : "top-0 bottom-0"
@@ -71,7 +71,7 @@ export function SectionContainer({
 
         {showVerticalBorders && (
           <div
-            className={`absolute right-0 w-px bg-[#5EC2F0]/[0.14] pointer-events-none z-10 ${
+            className={`absolute right-0 w-px bg-[#103A5E]/[0.11] dark:bg-[#5EC2F0]/[0.14] pointer-events-none z-10 ${
               extendTopBorder ? "-top-36 bottom-0" : "top-0 bottom-0"
             }`}
           />
@@ -80,10 +80,10 @@ export function SectionContainer({
         {crossMarkers && showTopBorder && (
           <>
             <div className="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 z-30">
-              <GridSpark className="w-5 h-5 sm:w-6 sm:h-6 text-[#5EC2F0]/45 hover:text-[#06B6D4] transition-colors" />
+              <GridSpark className="w-5 h-5 sm:w-6 sm:h-6 text-[#103A5E]/30 dark:text-[#5EC2F0]/45 hover:text-[#0587CA] dark:hover:text-[#06B6D4] transition-colors" />
             </div>
             <div className="absolute top-0 right-0 translate-x-1/2 -translate-y-1/2 z-30">
-              <GridSpark className="w-5 h-5 sm:w-6 sm:h-6 text-[#5EC2F0]/45 hover:text-[#06B6D4] transition-colors" />
+              <GridSpark className="w-5 h-5 sm:w-6 sm:h-6 text-[#103A5E]/30 dark:text-[#5EC2F0]/45 hover:text-[#0587CA] dark:hover:text-[#06B6D4] transition-colors" />
             </div>
           </>
         )}
@@ -99,17 +99,17 @@ export function SectionContainer({
         {crossMarkers && showBottomBorder && (
           <>
             <div className="absolute bottom-0 left-0 -translate-x-1/2 translate-y-1/2 z-30">
-              <GridSpark className="w-5 h-5 sm:w-6 sm:h-6 text-[#5EC2F0]/45 hover:text-[#06B6D4] transition-colors" />
+              <GridSpark className="w-5 h-5 sm:w-6 sm:h-6 text-[#103A5E]/30 dark:text-[#5EC2F0]/45 hover:text-[#0587CA] dark:hover:text-[#06B6D4] transition-colors" />
             </div>
             <div className="absolute bottom-0 right-0 translate-x-1/2 translate-y-1/2 z-30">
-              <GridSpark className="w-5 h-5 sm:w-6 sm:h-6 text-[#5EC2F0]/45 hover:text-[#06B6D4] transition-colors" />
+              <GridSpark className="w-5 h-5 sm:w-6 sm:h-6 text-[#103A5E]/30 dark:text-[#5EC2F0]/45 hover:text-[#0587CA] dark:hover:text-[#06B6D4] transition-colors" />
             </div>
           </>
         )}
       </div>
 
       {showBottomBorder && (
-        <div className="w-full h-px bg-[#5EC2F0]/[0.14] absolute bottom-0 inset-x-0 pointer-events-none z-10" />
+        <div className="w-full h-px bg-[#103A5E]/[0.11] dark:bg-[#5EC2F0]/[0.14] absolute bottom-0 inset-x-0 pointer-events-none z-10" />
       )}
     </section>
   );

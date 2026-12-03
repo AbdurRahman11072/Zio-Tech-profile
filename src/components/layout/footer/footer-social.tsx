@@ -52,7 +52,7 @@ export function FooterSocial({ className = "" }: FooterSocialProps) {
           aria-label={social.name}
           target={social.href.startsWith("mailto:") ? undefined : "_blank"}
           rel={social.href.startsWith("mailto:") ? undefined : "noopener noreferrer"}
-          className="w-11 h-11 rounded-[14px] bg-[#132338] border border-[#5EC2F0]/18 text-slate-200 flex items-center justify-center transition-all duration-300 ease-out hover:bg-primary hover:text-white hover:border-[#06B6D4] shadow-sm hover:shadow-[0_4px_18px_rgba(6,182,212,0.38)] hover:-translate-y-0.5 select-none shrink-0"
+          className="w-11 h-11 rounded-[14px] bg-white dark:bg-[#132338] border border-[#103A5E]/15 dark:border-[#5EC2F0]/18 text-[#103A5E] dark:text-slate-200 flex items-center justify-center transition-all duration-300 ease-out hover:bg-primary hover:text-white hover:border-[#0587CA] dark:hover:border-[#06B6D4] shadow-sm hover:shadow-[0_4px_18px_rgba(6,182,212,0.38)] hover:-translate-y-0.5 select-none shrink-0"
         >
           {social.icon}
         </Link>

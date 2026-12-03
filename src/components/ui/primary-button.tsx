@@ -75,13 +75,13 @@ const variantClasses = {
   },
   dark: {
     button:
-      "bg-[#132338] hover:bg-[#1C3A5E] text-white border border-[#5EC2F0]/20 shadow-[0_10px_25px_rgba(0,0,0,0.3)]",
-    arrowBadge: "bg-white/10 text-white",
+      "bg-[#103A5E] hover:bg-[#0D2E4D] dark:bg-[#132338] dark:hover:bg-[#1C3A5E] text-white border border-[#103A5E]/20 dark:border-[#5EC2F0]/20 shadow-[0_8px_22px_rgba(16,58,94,0.22)] dark:shadow-[0_10px_25px_rgba(0,0,0,0.3)]",
+    arrowBadge: "bg-white/15 dark:bg-white/10 text-white",
     arrowIcon: "text-white",
   },
   outline: {
     button:
-      "bg-transparent hover:bg-[#0587CA]/12 text-white border border-[#5EC2F0]/25",
+      "bg-white/80 dark:bg-transparent hover:bg-[#0587CA]/10 dark:hover:bg-[#0587CA]/12 text-[#10192B] dark:text-white border border-[#103A5E]/22 dark:border-[#5EC2F0]/25",
     arrowBadge: "bg-primary text-white",
     arrowIcon: "text-white",
   },

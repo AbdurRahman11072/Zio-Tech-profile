@@ -21,8 +21,8 @@ export function CareerFamilySection({
     <section className="relative w-full pt-32 lg:pt-40 overflow-hidden">
       {/* ZIO TECH Navy + Cyan Atmospheric Backdrop */}
       <div className="absolute top-0 inset-x-0 w-full h-[640px] pointer-events-none z-0 overflow-hidden select-none">
-        <div className="absolute top-12 left-1/2 -translate-x-1/2 w-[820px] h-[360px] bg-[#06B6D4]/16 rounded-full blur-[140px]" />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#081322]/40 via-[#060D17]/80 to-[#060D17]" />
+        <div className="absolute top-12 left-1/2 -translate-x-1/2 w-[820px] h-[360px] bg-[#06B6D4]/12 dark:bg-[#06B6D4]/16 rounded-full blur-[140px]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#EAF2FA]/60 via-[#F7FAFC]/80 to-[#F7FAFC] dark:from-[#081322]/40 dark:via-[#060D17]/80 dark:to-[#060D17]" />
       </div>
 
       <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
@@ -32,12 +32,12 @@ export function CareerFamilySection({
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="text-center max-w-3xl mx-auto mb-12 sm:mb-16"
         >
-          <span className="text-[#06B6D4] font-mono text-xs sm:text-sm uppercase tracking-[0.14em] mb-3 inline-block">
+          <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-xs sm:text-sm uppercase tracking-[0.14em] mb-3 inline-block">
             [ Careers at ZIO TECH LIMITED ]
           </span>
-          <h1 className="text-4xl md:text-5xl lg:text-[60px] text-white font-display font-bold tracking-tight leading-[1.14]">
+          <h1 className="text-4xl md:text-5xl lg:text-[60px] text-foreground font-display font-bold tracking-tight leading-[1.14]">
             Build the Future{" "}
-            <span className="font-serif italic font-normal text-[#5EC2F0]">
+            <span className="font-serif italic font-normal text-[#0587CA] dark:text-[#5EC2F0]">
               With Us
             </span>
           </h1>

@@ -10,6 +10,7 @@ export interface FeaturedProject {
   description: string;
   tag: string;
   bgColor: string;
+  lightBgColor: string;
   accentColor: string;
   offerings: string[];
   stack: string[];
@@ -31,6 +32,7 @@ export const featuredProjects: FeaturedProject[] = [
     id: "01",
     slug: "software-ites-engineering",
     bgColor: "#091526",
+    lightBgColor: "#F0F6FC",
     accentColor: "#06B6D4",
     tag: "Software / ITES",
     title: "End-to-End Software Product Engineering & Dedicated ITES Platforms",
@@ -56,6 +58,7 @@ export const featuredProjects: FeaturedProject[] = [
     id: "02",
     slug: "ecommerce-platforms",
     bgColor: "#081D2B",
+    lightBgColor: "#EDF8F6",
     accentColor: "#4DC9A0",
     tag: "e-Commerce",
     title: "High-Conversion eCommerce Storefronts & Local Payment Ecosystems",
@@ -81,6 +84,7 @@ export const featuredProjects: FeaturedProject[] = [
     id: "03",
     slug: "telecom-oss-bss",
     bgColor: "#0B172A",
+    lightBgColor: "#EFF4FA",
     accentColor: "#5EC2F0",
     tag: "Telecom Services",
     title: "Carrier-Grade Telecom Billing, OSS/BSS & Redundant Network Systems",
@@ -106,6 +110,7 @@ export const featuredProjects: FeaturedProject[] = [
     id: "04",
     slug: "cybersecurity-api-compliance",
     bgColor: "#0F152D",
+    lightBgColor: "#F2F3FC",
     accentColor: "#6366F1",
     tag: "Cybersecurity & API Auth",
     title: "ISO 27001-Aligned Security Audits, Malware Remediation & Zero-Trust APIs",

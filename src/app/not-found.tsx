@@ -13,10 +13,10 @@ export default function NotFound() {
       />
 
       <div className="relative z-10 text-center max-w-lg mx-auto flex flex-col items-center">
-        <span className="text-[#06B6D4] font-mono text-xs sm:text-sm font-semibold tracking-wider uppercase mb-3">
+        <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-xs sm:text-sm font-semibold tracking-wider uppercase mb-3">
           404 // Route Not Found
         </span>
-        <h1 className="text-4xl sm:text-5xl font-bold font-display text-white tracking-tight mb-4">
+        <h1 className="text-4xl sm:text-5xl font-bold font-display text-foreground tracking-tight mb-4">
           Page Not Available
         </h1>
         <p className="text-primary-text text-base mb-8 leading-relaxed">

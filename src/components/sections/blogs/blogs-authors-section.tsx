@@ -23,12 +23,12 @@ export function BlogsAuthorsSection() {
           transition={{ duration: 0.6 }}
           className="text-center max-w-3xl mx-auto mb-12 sm:mb-16"
         >
-          <span className="text-[#06B6D4] font-mono text-sm uppercase tracking-[0.14em] mb-3 inline-block">
+          <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-sm uppercase tracking-[0.14em] mb-3 inline-block">
             [ Authors ]
           </span>
-          <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display font-bold text-white tracking-tight">
+          <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display font-bold text-foreground tracking-tight">
             Engineers Behind{" "}
-            <span className="font-serif italic font-normal text-[#5EC2F0]">
+            <span className="font-serif italic font-normal text-[#0587CA] dark:text-[#5EC2F0]">
               The Insights
             </span>
           </h2>

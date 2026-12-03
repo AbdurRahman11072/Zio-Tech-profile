@@ -23,24 +23,24 @@ export const COOKIES_SECTIONS: LegalSection[] = [
       <>
         <p>We organize cookies used on ziotechnology.net into three transparent categories:</p>
         <div className="space-y-4">
-          <div className="p-4 rounded-xl bg-white/[0.04] border border-white/10">
-            <h4 className="text-white font-semibold text-sm mb-1">1. Strictly Necessary Cookies (Essential)</h4>
-            <p className="text-xs sm:text-sm text-slate-300">
+          <div className="p-4 rounded-xl bg-[#F4F8FC] dark:bg-white/[0.04] border border-[#103A5E]/12 dark:border-white/10">
+            <h4 className="text-foreground font-semibold text-sm mb-1">1. Strictly Necessary Cookies (Essential)</h4>
+            <p className="text-xs sm:text-sm text-[#475569] dark:text-slate-300">
               Required for core site navigation, secure form submissions, security protections, and interactive interface states. Disabling these may impact site functionality.
             </p>
           </div>
 
-          <div className="p-4 rounded-xl bg-white/[0.04] border border-white/10">
-            <h4 className="text-white font-semibold text-sm mb-1">2. Performance &amp; Diagnostic Cookies</h4>
-            <p className="text-xs sm:text-sm text-slate-300">
+          <div className="p-4 rounded-xl bg-[#F4F8FC] dark:bg-white/[0.04] border border-[#103A5E]/12 dark:border-white/10">
+            <h4 className="text-foreground font-semibold text-sm mb-1">2. Performance &amp; Diagnostic Cookies</h4>
+            <p className="text-xs sm:text-sm text-[#475569] dark:text-slate-300">
               Collect aggregate, non-personally identifiable telemetry regarding page load speeds, Core Web Vitals, and navigation paths so our engineering team can maintain fast, resilient web performance.
             </p>
           </div>
 
-          <div className="p-4 rounded-xl bg-white/[0.04] border border-white/10">
-            <h4 className="text-white font-semibold text-sm mb-1">3. Preference &amp; Functionality Cookies</h4>
-            <p className="text-xs sm:text-sm text-slate-300">
-              Remember helpful interface selections such as FAQ category filters or blog search preferences across visits.
+          <div className="p-4 rounded-xl bg-[#F4F8FC] dark:bg-white/[0.04] border border-[#103A5E]/12 dark:border-white/10">
+            <h4 className="text-foreground font-semibold text-sm mb-1">3. Preference &amp; Functionality Cookies</h4>
+            <p className="text-xs sm:text-sm text-[#475569] dark:text-slate-300">
+              Remember helpful interface selections such as your light/dark color-scheme preference, FAQ category filters, or blog search preferences across visits.
             </p>
           </div>
         </div>
@@ -57,7 +57,7 @@ export const COOKIES_SECTIONS: LegalSection[] = [
         </p>
         <p>
           If you have any questions regarding this Cookie Policy, please reach us at{" "}
-          <a href="mailto:info@ziotechnology.net" className="text-[#06B6D4] hover:underline">
+          <a href="mailto:info@ziotechnology.net" className="text-[#0369A1] dark:text-[#06B6D4] hover:underline">
             info@ziotechnology.net
           </a>.
         </p>
@@ -87,15 +87,15 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
     content: (
       <>
         <p>We collect only the information needed to scope solutions, respond to inquiries, and deliver contracted services:</p>
-        <ul className="list-disc pl-5 space-y-2 text-slate-300">
+        <ul className="list-disc pl-5 space-y-2 text-[#334155] dark:text-slate-300">
           <li>
-            <strong className="text-white">Contact Details:</strong> Full name, business email address, phone or WhatsApp number, and organization name provided via our consultation form or direct messages.
+            <strong className="text-foreground">Contact Details:</strong> Full name, business email address, phone or WhatsApp number, and organization name provided via our consultation form or direct messages.
           </li>
           <li>
-            <strong className="text-white">Project &amp; Technical Requirements:</strong> Architecture goals, service categories, security audit scope, and timelines shared during discovery.
+            <strong className="text-foreground">Project &amp; Technical Requirements:</strong> Architecture goals, service categories, security audit scope, and timelines shared during discovery.
           </li>
           <li>
-            <strong className="text-white">Technical Diagnostics:</strong> Standard server logs and anonymized browser/performance metadata used to safeguard infrastructure against abuse.
+            <strong className="text-foreground">Technical Diagnostics:</strong> Standard server logs and anonymized browser/performance metadata used to safeguard infrastructure against abuse.
           </li>
         </ul>
       </>
@@ -106,13 +106,13 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
     title: "How We Use Your Information",
     content: (
       <>
-        <ul className="list-disc pl-5 space-y-2 text-slate-300">
+        <ul className="list-disc pl-5 space-y-2 text-[#334155] dark:text-slate-300">
           <li>Responding to consultation requests with scoped technical approaches, timelines, and proposals.</li>
           <li>Delivering contracted software engineering, eCommerce, telecom, cloud, and cybersecurity services.</li>
           <li>Providing 24/7 post-launch infrastructure monitoring, patching, and SLA-backed support.</li>
           <li>Maintaining system integrity, preventing unauthorized access, and meeting legal obligations.</li>
         </ul>
-        <p className="text-white font-medium">
+        <p className="text-foreground font-medium">
           ZIO TECH LIMITED never sells, rents, or trades client or visitor data to third-party brokers.
         </p>
       </>
@@ -128,10 +128,10 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
         </p>
         <p>
           To request access, correction, or deletion of your personal data, contact{" "}
-          <a href="mailto:info@ziotechnology.net" className="text-[#06B6D4] hover:underline">
+          <a href="mailto:info@ziotechnology.net" className="text-[#0369A1] dark:text-[#06B6D4] hover:underline">
             info@ziotechnology.net
           </a>{" "}
-          or call <span className="text-white">+880 1704-020675</span>.
+          or call <span className="text-foreground font-medium">+880 1704-020675</span>.
         </p>
       </>
     ),
@@ -172,7 +172,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
     title: "Intellectual Property & Client Ownership",
     content: (
       <>
-        <p className="text-white font-medium">
+        <p className="text-foreground font-medium">
           Upon full settlement of agreed engagement milestones, intellectual property rights for bespoke custom source code and project deliverables engineered specifically for the Client transfer to the Client as outlined in the executed SOW.
         </p>
         <p>
@@ -191,7 +191,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
         </p>
         <p>
           For questions regarding these Terms of Service, contact our Dhaka office at{" "}
-          <a href="mailto:info@ziotechnology.net" className="text-[#06B6D4] hover:underline">
+          <a href="mailto:info@ziotechnology.net" className="text-[#0369A1] dark:text-[#06B6D4] hover:underline">
             info@ziotechnology.net
           </a>.
         </p>

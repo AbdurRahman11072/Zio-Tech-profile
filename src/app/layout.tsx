@@ -10,14 +10,27 @@ import "./globals.css";
 export const viewport: Viewport = siteViewport;
 export const metadata: Metadata = siteMetadata;
 
+const COLOR_SCHEME_INIT_SCRIPT =
+  'try{var s=localStorage.getItem("color-scheme");if(s==="dark"){document.querySelectorAll(\'meta[name="color-scheme"]\').forEach(function(m){m.content="dark";});}}catch(e){}';
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${fontVariables} h-full antialiased`}>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${fontVariables} h-full antialiased`}
+    >
       <head>
+        <meta name="color-scheme" content="light" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: COLOR_SCHEME_INIT_SCRIPT,
+          }}
+        />
         <link rel="icon" href="/zio/ziotech-favicon.svg?v=2" type="image/svg+xml" />
         <link rel="icon" href="/favicon.ico?v=2" sizes="48x48 32x32 16x16" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" sizes="180x180" />

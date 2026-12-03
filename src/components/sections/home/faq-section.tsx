@@ -37,13 +37,13 @@ export function FaqSection({
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="w-full lg:w-4/12 flex flex-col items-start pt-2"
         >
-          <span className="text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-4">
+          <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-4">
             [ Support Center ]
           </span>
 
-          <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display font-bold text-white tracking-tight leading-[1.12] mb-5">
+          <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display font-bold text-foreground tracking-tight leading-[1.12] mb-5">
             Frequently <br />
-            <span className="font-serif italic font-normal text-[#5EC2F0]">
+            <span className="font-serif italic font-normal text-[#0587CA] dark:text-[#5EC2F0]">
               Asked Questions
             </span>
           </h2>
@@ -84,7 +84,7 @@ export function FaqSection({
             <div className="pt-2 flex justify-start sm:justify-end">
               <Link
                 href="/faqs"
-                className="inline-flex items-center gap-2 text-[14px] md:text-[15px] font-medium text-[#06B6D4] hover:text-[#4DC9A0] transition-colors group"
+                className="inline-flex items-center gap-2 text-[14px] md:text-[15px] font-medium text-[#0369A1] dark:text-[#06B6D4] hover:text-[#0F766E] dark:hover:text-[#4DC9A0] transition-colors group"
               >
                 <span>View all {items.length} Support Center FAQs</span>
                 <ArrowUpRight className="w-4 h-4 stroke-[2.5] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />

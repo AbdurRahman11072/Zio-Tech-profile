@@ -167,21 +167,21 @@ export function DesignProcessSection() {
     <section
       ref={sectionRef}
       id="process"
-      className="relative z-10 w-full overflow-hidden bg-gradient-to-b from-[#081322] via-[#0C1A29] to-[#060D17] flex items-center justify-center border-y border-[#5EC2F0]/14"
+      className="relative z-10 w-full overflow-hidden bg-gradient-to-b from-[#EAF2FA] via-[#F2F7FC] to-[#E6F0F8] dark:from-[#081322] dark:via-[#0C1A29] dark:to-[#060D17] flex items-center justify-center border-y border-[#103A5E]/12 dark:border-[#5EC2F0]/14"
     >
       {/* Blueprint Grid Background */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 pointer-events-none z-0 opacity-30"
+        className="absolute inset-0 pointer-events-none z-0 opacity-50 dark:opacity-30"
         style={{
           backgroundImage:
-            "linear-gradient(to right, rgba(94, 194, 240, 0.1) 1px, transparent 1px), linear-gradient(to bottom, rgba(94, 194, 240, 0.1) 1px, transparent 1px)",
+            "linear-gradient(to right, var(--border) 1px, transparent 1px), linear-gradient(to bottom, var(--border) 1px, transparent 1px)",
           backgroundSize: "64px 64px",
         }}
       />
       <div
         aria-hidden="true"
-        className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[900px] h-[360px] bg-[#0587CA]/20 blur-[140px] pointer-events-none z-0"
+        className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[900px] h-[360px] bg-[#0587CA]/10 dark:bg-[#0587CA]/20 blur-[140px] pointer-events-none z-0"
       />
 
       <div
@@ -190,27 +190,27 @@ export function DesignProcessSection() {
       >
         {/* Header Area */}
         <div className="flex flex-wrap items-center justify-between gap-3 mb-2.5 md:mb-3.5">
-          <span className="text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em]">
+          <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em]">
             [ Engineering Delivery Process ]
           </span>
-          <span className="hidden md:inline-flex items-center gap-2 text-xs font-mono text-slate-400">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#06B6D4] animate-pulse" />
+          <span className="hidden md:inline-flex items-center gap-2 text-xs font-mono text-[#475569] dark:text-slate-400">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#0587CA] dark:bg-[#06B6D4] animate-pulse" />
             Scroll to step through 01–06
           </span>
         </div>
 
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 lg:gap-8 mb-5 md:mb-7 w-full">
           <div className="flex flex-col items-start lg:w-1/2">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] font-display font-bold text-white tracking-tight leading-[1.12] max-w-xl">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] font-display font-bold text-foreground tracking-tight leading-[1.12] max-w-xl">
               A Faster, Secure Way To Build{" "}
-              <span className="font-serif italic font-normal text-[#5EC2F0]">
+              <span className="font-serif italic font-normal text-[#0587CA] dark:text-[#5EC2F0]">
                 Enterprise Software.
               </span>
             </h2>
           </div>
 
           <div className="lg:w-[45%] flex items-center">
-            <p className="text-slate-300 text-sm md:text-[15px] leading-relaxed font-sans max-w-md lg:ml-auto">
+            <p className="text-[#475569] dark:text-slate-300 text-sm md:text-[15px] leading-relaxed font-sans max-w-md lg:ml-auto">
               Short sprint cycles and working demos over long specs—combining
               discovery, ISO 27001-aligned security, CI/CD engineering, and
               named 24/7 post-launch support.
@@ -221,7 +221,7 @@ export function DesignProcessSection() {
         {/* Scrubbed Stage Progress Track */}
         <div
           aria-hidden="true"
-          className="w-full h-[2px] bg-[#5EC2F0]/15 rounded-full overflow-hidden mb-5 md:mb-7"
+          className="w-full h-[2px] bg-[#103A5E]/15 dark:bg-[#5EC2F0]/15 rounded-full overflow-hidden mb-5 md:mb-7"
         >
           <div
             ref={progressBarRef}

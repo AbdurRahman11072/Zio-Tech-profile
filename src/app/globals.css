@@ -2,57 +2,215 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@custom-variant dark (&:is(.dark *));
+/*
+ * Tailwind v4 dark variant backed by <meta name="color-scheme" content="dark">.
+ * Light mode is the site default; dark mode activates when toggled by the user.
+ */
+@custom-variant dark (&:where(:root:has(> head > meta[name="color-scheme"][content="dark"]), :root:has(> head > meta[name="color-scheme"][content="dark"]) *));
 
 :root {
-  /* Native Browser UI Theming */
-  color-scheme: dark;
-  accent-color: #0587CA;
+  /* Light mode is the explicit site default; switches to dark when user toggles */
+  color-scheme: light;
+  --color-scheme: light;
 
   /* Tier 1: ZIO TECH LIMITED Brand Palette Literals */
   --zio-navy-950: #060D17;
   --zio-navy-900: #0C1A29;
   --zio-navy-800: #132338;
   --zio-navy-700: #1C3A5E;
+  --zio-navy-inset: #07111F;
   --zio-blue-500: #0587CA;
   --zio-blue-600: #046BA3;
+  --zio-blue-700: #0369A1;
   --zio-blue-300: #5EC2F0;
   --zio-cyan-400: #06B6D4;
   --zio-cyan-600: #0891A8;
   --zio-mint-400: #4DC9A0;
-  --zio-mint-600: #2F9A76;
+  --zio-mint-700: #0F766E;
   --zio-indigo-500: #6366F1;
-  --zio-indigo-700: #4338CA;
   --zio-indigo-950: #1E1B4B;
 
-  /* Tier 2: Semantic Design Tokens */
-  --background: var(--zio-navy-950);
-  --foreground: #F8FAFC;
+  /* Light Mode Surface & Ink Literals */
+  --zio-light-bg: #F7FAFC;
+  --zio-light-surface: #FFFFFF;
+  --zio-light-elevated: #EEF4F9;
+  --zio-light-inset: #F1F6FA;
+  --zio-light-ink: #10192B;
+  --zio-light-text: #475569;
+  --zio-light-muted: #64748B;
+  --zio-light-border: rgba(16, 58, 94, 0.14);
+  --zio-light-border-strong: rgba(16, 58, 94, 0.24);
+  --zio-light-scrollbar-thumb: #94A3B8;
+  --zio-light-scrollbar-track: #E2E8F0;
+
+  /* Dark Mode Surface & Ink Literals */
+  --zio-dark-bg: #060D17;
+  --zio-dark-surface: #0C1A29;
+  --zio-dark-elevated: #132338;
+  --zio-dark-inset: #07111F;
+  --zio-dark-ink: #F8FAFC;
+  --zio-dark-text: #94A3B8;
+  --zio-dark-muted: #94A3B8;
+  --zio-dark-border: rgba(94, 194, 240, 0.16);
+  --zio-dark-border-strong: rgba(94, 194, 240, 0.28);
+  --zio-dark-scrollbar-thumb: #1C3A5E;
+  --zio-dark-scrollbar-track: #060D17;
+
+  /* Tier 2: Semantic Design Tokens (Light default fallback for older browsers) */
+  --background: var(--zio-light-bg);
+  --foreground: var(--zio-light-ink);
   --primary: var(--zio-blue-500);
   --primary-hover: var(--zio-blue-600);
-  --primary-accent: var(--zio-cyan-400);
-  --secondary-accent: var(--zio-mint-400);
+  --primary-accent: var(--zio-blue-700);
+  --secondary-accent: var(--zio-mint-700);
+  --sky-accent: var(--zio-blue-500);
   --primary-foreground: #FFFFFF;
-  --color-text: #94A3B8;
-  --color-header: #E2E8F0;
+  --color-text: var(--zio-light-text);
+  --color-header: var(--zio-light-ink);
   --primary-gradient: linear-gradient(135deg, #0587CA 0%, #06B6D4 55%, #4DC9A0 100%);
-  --color-nav: #0C1A29;
-  --color-card: #0E1C2E;
-  --card: #0E1C2E;
-  --card-foreground: #F8FAFC;
-  --popover: #0E1C2E;
-  --popover-foreground: #F8FAFC;
-  --secondary: var(--zio-navy-800);
-  --secondary-foreground: #F8FAFC;
-  --muted: var(--zio-navy-800);
-  --muted-foreground: #94A3B8;
-  --accent: var(--zio-navy-700);
-  --accent-foreground: #F8FAFC;
-  --destructive: #EF4444;
-  --border: rgba(94, 194, 240, 0.15);
-  --input: rgba(94, 194, 240, 0.22);
-  --ring: var(--zio-cyan-400);
+  --color-nav: rgba(255, 255, 255, 0.88);
+  --color-card: var(--zio-light-surface);
+  --card: var(--zio-light-surface);
+  --card-foreground: var(--zio-light-ink);
+  --surface-elevated: var(--zio-light-elevated);
+  --surface-inset: var(--zio-light-inset);
+  --popover: var(--zio-light-surface);
+  --popover-foreground: var(--zio-light-ink);
+  --secondary: var(--zio-light-elevated);
+  --secondary-foreground: var(--zio-light-ink);
+  --muted: var(--zio-light-elevated);
+  --muted-foreground: var(--zio-light-muted);
+  --accent: var(--zio-light-elevated);
+  --accent-foreground: var(--zio-light-ink);
+  --destructive: #DC2626;
+  --field-error-text: #B91C1C;
+  --border: var(--zio-light-border);
+  --border-strong: var(--zio-light-border-strong);
+  --input: rgba(16, 58, 94, 0.22);
+  --ring: var(--zio-blue-500);
   --radius: 0.625rem;
+  --scrollbar-thumb: var(--zio-light-scrollbar-thumb);
+  --scrollbar-track: var(--zio-light-scrollbar-track);
+  --accent-color-ui: var(--zio-blue-600);
+  --blog-prose-text: #334155;
+  --blog-code-bg: rgba(5, 135, 202, 0.1);
+  --blog-code-text: #0369A1;
+  --blog-pre-bg: #0C1A29;
+  --blog-blockquote-bg: rgba(5, 135, 202, 0.07);
+  --blog-blockquote-text: #1E293B;
+
+  /* Map <meta name="color-scheme" content="dark"> manual override into CSS cascade */
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+    --color-scheme: dark;
+    --background: var(--zio-dark-bg);
+    --foreground: var(--zio-dark-ink);
+    --primary-accent: var(--zio-cyan-400);
+    --secondary-accent: var(--zio-mint-400);
+    --sky-accent: var(--zio-blue-300);
+    --color-text: var(--zio-dark-text);
+    --color-header: #E2E8F0;
+    --color-nav: rgba(12, 26, 41, 0.88);
+    --color-card: var(--zio-dark-surface);
+    --card: #0E1C2E;
+    --card-foreground: var(--zio-dark-ink);
+    --surface-elevated: var(--zio-dark-elevated);
+    --surface-inset: var(--zio-dark-inset);
+    --popover: #0E1C2E;
+    --popover-foreground: var(--zio-dark-ink);
+    --secondary: var(--zio-dark-elevated);
+    --secondary-foreground: var(--zio-dark-ink);
+    --muted: var(--zio-dark-elevated);
+    --muted-foreground: var(--zio-dark-muted);
+    --accent: var(--zio-navy-700);
+    --accent-foreground: var(--zio-dark-ink);
+    --destructive: #EF4444;
+    --field-error-text: #FCA5A5;
+    --border: var(--zio-dark-border);
+    --border-strong: var(--zio-dark-border-strong);
+    --input: rgba(94, 194, 240, 0.22);
+    --ring: var(--zio-cyan-400);
+    --scrollbar-thumb: var(--zio-dark-scrollbar-thumb);
+    --scrollbar-track: var(--zio-dark-scrollbar-track);
+    --accent-color-ui: var(--zio-blue-500);
+    --blog-prose-text: #CBD5E1;
+    --blog-code-bg: rgba(6, 182, 212, 0.12);
+    --blog-code-text: #5EC2F0;
+    --blog-blockquote-bg: rgba(6, 182, 212, 0.06);
+    --blog-blockquote-text: #E2E8F0;
+  }
+
+  /* Modern CSS light-dark() automatically resolves against computed color-scheme */
+  @supports (color: light-dark(white, black)) {
+    --background: light-dark(var(--zio-light-bg), var(--zio-dark-bg));
+    --foreground: light-dark(var(--zio-light-ink), var(--zio-dark-ink));
+    --primary-accent: light-dark(var(--zio-blue-700), var(--zio-cyan-400));
+    --secondary-accent: light-dark(var(--zio-mint-700), var(--zio-mint-400));
+    --sky-accent: light-dark(var(--zio-blue-500), var(--zio-blue-300));
+    --color-text: light-dark(var(--zio-light-text), var(--zio-dark-text));
+    --color-header: light-dark(var(--zio-light-ink), #E2E8F0);
+    --color-nav: light-dark(rgba(255, 255, 255, 0.88), rgba(12, 26, 41, 0.88));
+    --color-card: light-dark(var(--zio-light-surface), var(--zio-dark-surface));
+    --card: light-dark(var(--zio-light-surface), #0E1C2E);
+    --card-foreground: light-dark(var(--zio-light-ink), var(--zio-dark-ink));
+    --surface-elevated: light-dark(var(--zio-light-elevated), var(--zio-dark-elevated));
+    --surface-inset: light-dark(var(--zio-light-inset), var(--zio-dark-inset));
+    --popover: light-dark(var(--zio-light-surface), #0E1C2E);
+    --popover-foreground: light-dark(var(--zio-light-ink), var(--zio-dark-ink));
+    --secondary: light-dark(var(--zio-light-elevated), var(--zio-dark-elevated));
+    --secondary-foreground: light-dark(var(--zio-light-ink), var(--zio-dark-ink));
+    --muted: light-dark(var(--zio-light-elevated), var(--zio-dark-elevated));
+    --muted-foreground: light-dark(var(--zio-light-muted), var(--zio-dark-muted));
+    --accent: light-dark(var(--zio-light-elevated), var(--zio-navy-700));
+    --accent-foreground: light-dark(var(--zio-light-ink), var(--zio-dark-ink));
+    --destructive: light-dark(#DC2626, #EF4444);
+    --field-error-text: light-dark(#B91C1C, #FCA5A5);
+    --border: light-dark(var(--zio-light-border), var(--zio-dark-border));
+    --border-strong: light-dark(var(--zio-light-border-strong), var(--zio-dark-border-strong));
+    --input: light-dark(rgba(16, 58, 94, 0.22), rgba(94, 194, 240, 0.22));
+    --ring: light-dark(var(--zio-blue-500), var(--zio-cyan-400));
+    --scrollbar-thumb: light-dark(var(--zio-light-scrollbar-thumb), var(--zio-dark-scrollbar-thumb));
+    --scrollbar-track: light-dark(var(--zio-light-scrollbar-track), var(--zio-dark-scrollbar-track));
+    --accent-color-ui: light-dark(var(--zio-blue-600), var(--zio-blue-500));
+    --blog-prose-text: light-dark(#334155, #CBD5E1);
+    --blog-code-bg: light-dark(rgba(5, 135, 202, 0.1), rgba(6, 182, 212, 0.12));
+    --blog-code-text: light-dark(#0369A1, #5EC2F0);
+    --blog-blockquote-bg: light-dark(rgba(5, 135, 202, 0.07), rgba(6, 182, 212, 0.06));
+    --blog-blockquote-text: light-dark(#1E293B, #E2E8F0);
+  }
+
+  /* Native browser UI theming */
+  accent-color: var(--accent-color-ui);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* Forced Colors Mode (Windows High Contrast) system fallbacks */
+@media (forced-colors: active) {
+  :root {
+    --background: Canvas;
+    --foreground: CanvasText;
+    --card: Canvas;
+    --color-card: Canvas;
+    --border: CanvasText;
+    --primary: Highlight;
+    --primary-accent: LinkText;
+  }
+}
+
+/*
+ * Dual-scheme visibility utilities for HTML media (logos) and theme toggle icons.
+ * Light mode is the default; dark mode activates when <meta name="color-scheme" content="dark">.
+ */
+.if-dark {
+  display: none !important;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .if-dark {
+  display: revert !important;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .if-light {
+  display: none !important;
 }
 
 @theme inline {
@@ -64,10 +222,14 @@
   --color-header-text: var(--color-header);
   --color-cyan-accent: var(--primary-accent);
   --color-mint-accent: var(--secondary-accent);
+  --color-sky-accent: var(--sky-accent);
   --primary-gradient: var(--primary-gradient);
   --color-nav: var(--color-nav);
   --color-card: var(--color-card);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-inset: var(--surface-inset);
   --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-muted: var(--muted);
@@ -79,9 +241,25 @@
 }
 
 html {
-  scrollbar-color: #1C3A5E #060D17;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
   scrollbar-width: auto;
   scroll-behavior: smooth;
+}
+
+/* Legacy fallback for browsers without scrollbar-color support */
+@supports not (scrollbar-color: auto) {
+  html::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+
+  html::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+  }
+
+  html::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
 }
 
 body {
@@ -106,6 +284,13 @@ body {
 }
 
 .zio-gradient-text {
+  background: linear-gradient(90deg, #0369A1 0%, #0587CA 50%, #0F766E 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .zio-gradient-text {
   background: linear-gradient(90deg, #5EC2F0 0%, #06B6D4 50%, #4DC9A0 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -133,7 +318,7 @@ body {
 
 /* Post-interaction form validation styling (:user-invalid / :user-valid) */
 .zio-field-input:is(:user-invalid, .user-invalid-fallback) {
-  border-color: #F87171;
+  border-color: var(--destructive);
   background-color: rgba(239, 68, 68, 0.08);
 }
 
@@ -142,14 +327,14 @@ body {
 }
 
 .zio-field-input:not([type="range"]):user-valid {
-  border-color: rgba(77, 201, 160, 0.55);
+  border-color: rgba(15, 118, 110, 0.55);
 }
 
 .zio-field-error {
   display: none;
   align-items: center;
   gap: 0.375rem;
-  color: #FCA5A5;
+  color: var(--field-error-text);
   font-size: 0.8125rem;
   margin-block-start: 0.375rem;
 }
@@ -216,7 +401,7 @@ body {
 
 /* Blog Rich Text Content Styles */
 .blog-rich-content {
-  color: #CBD5E1;
+  color: var(--blog-prose-text);
   font-size: 1.0625rem;
   line-height: 1.85;
 }
@@ -225,7 +410,7 @@ body {
 .blog-rich-content .p1,
 .blog-rich-content .p2 {
   margin-bottom: 1.5rem;
-  color: #CBD5E1;
+  color: var(--blog-prose-text);
   font-size: 1.0625rem;
   line-height: 1.85;
 }
@@ -241,14 +426,14 @@ body {
 
 .blog-rich-content h1,
 .blog-rich-content h2 {
-  color: #F8FAFC;
+  color: var(--foreground);
   font-size: 1.75rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   margin-top: 2.75rem;
   margin-bottom: 1rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(94, 194, 240, 0.14);
+  border-bottom: 1px solid var(--border);
 }
 
 @media (min-width: 640px) {
@@ -259,7 +444,7 @@ body {
 }
 
 .blog-rich-content h3 {
-  color: var(--primary-accent, #06B6D4);
+  color: var(--primary-accent);
   font-size: 1.35rem;
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -276,7 +461,7 @@ body {
 .blog-rich-content h4,
 .blog-rich-content h5,
 .blog-rich-content h6 {
-  color: #F8FAFC;
+  color: var(--foreground);
   font-size: 1.2rem;
   font-weight: 600;
   margin-top: 1.75rem;
@@ -285,12 +470,12 @@ body {
 
 .blog-rich-content strong,
 .blog-rich-content b {
-  color: #F8FAFC;
+  color: var(--foreground);
   font-weight: 600;
 }
 
 .blog-rich-content a {
-  color: var(--primary-accent, #06B6D4);
+  color: var(--primary-accent);
   text-decoration: underline;
   text-underline-offset: 4px;
   transition: opacity 0.2s ease;
@@ -305,7 +490,7 @@ body {
   margin-top: 1rem;
   margin-bottom: 1.5rem;
   padding-left: 1.5rem;
-  color: #CBD5E1;
+  color: var(--blog-prose-text);
 }
 
 .blog-rich-content ol {
@@ -313,7 +498,7 @@ body {
   margin-top: 1rem;
   margin-bottom: 1.5rem;
   padding-left: 1.5rem;
-  color: #CBD5E1;
+  color: var(--blog-prose-text);
 }
 
 .blog-rich-content li {
@@ -322,40 +507,44 @@ body {
 }
 
 .blog-rich-content li::marker {
-  color: var(--primary-accent, #06B6D4);
+  color: var(--primary-accent);
 }
 
 .blog-rich-content blockquote {
   margin: 1.75rem 0;
   padding: 1rem 1.25rem;
-  border-left: 4px solid var(--primary-accent, #06B6D4);
-  background: rgba(6, 182, 212, 0.06);
+  border-left: 4px solid var(--primary-accent);
+  background: var(--blog-blockquote-bg);
   border-radius: 0 0.75rem 0.75rem 0;
   font-style: italic;
-  color: #E2E8F0;
+  color: var(--blog-blockquote-text);
 }
 
 .blog-rich-content img {
   border-radius: 1rem;
   margin: 2rem auto;
-  border: 1px solid rgba(94, 194, 240, 0.16);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(16, 58, 94, 0.18);
   max-width: 100%;
   height: auto;
 }
 
 .blog-rich-content code {
-  background: rgba(6, 182, 212, 0.12);
-  color: #5EC2F0;
+  background: var(--blog-code-bg);
+  color: var(--blog-code-text);
   padding: 0.2rem 0.4rem;
   border-radius: 0.375rem;
   font-size: 0.9em;
   font-family: var(--font-mono);
 }
 
+/* Code blocks stay dark in both modes with re-declared inherited colors */
 .blog-rich-content pre {
-  background: #0C1A29;
-  border: 1px solid rgba(94, 194, 240, 0.16);
+  color-scheme: dark;
+  background: var(--blog-pre-bg);
+  color: #F8FAFC;
+  accent-color: var(--accent-color-ui);
+  border: 1px solid rgba(94, 194, 240, 0.2);
   padding: 1.25rem;
   border-radius: 0.75rem;
   overflow-x: auto;

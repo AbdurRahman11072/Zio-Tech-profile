@@ -158,6 +158,7 @@ export function InteractiveOrbitCtaSection() {
               variant="outline"
               size="md"
               glow={false}
+              className="!bg-transparent hover:!bg-white/10 !text-white !border-[#5EC2F0]/35"
             />
           </motion.div>
         </div>

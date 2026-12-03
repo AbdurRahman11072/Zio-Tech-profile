@@ -32,12 +32,12 @@ export function FaqAccordionList({
 }: FaqAccordionListProps) {
   return (
     <div className="lg:col-span-8 flex flex-col">
-      <div className="flex items-center justify-between mb-6 pb-3 border-b border-[#5EC2F0]/14 text-sm">
+      <div className="flex items-center justify-between mb-6 pb-3 border-b border-[#103A5E]/12 dark:border-[#5EC2F0]/14 text-sm">
         <div className="text-primary-text font-medium">
-          Showing <span className="text-white font-semibold">{faqs.length}</span>{" "}
+          Showing <span className="text-foreground font-semibold">{faqs.length}</span>{" "}
           of {totalCount} Questions
           {selectedCategory !== "All" && (
-            <span className="ml-1 text-[#06B6D4]">
+            <span className="ml-1 text-[#0369A1] dark:text-[#06B6D4]">
               in &quot;{selectedCategory}&quot;
             </span>
           )}
@@ -47,7 +47,7 @@ export function FaqAccordionList({
           <button
             type="button"
             onClick={areAllExpanded ? onCollapseAll : onExpandAll}
-            className="inline-flex items-center gap-1.5 text-[#06B6D4] hover:text-white transition-colors cursor-pointer text-xs sm:text-sm font-medium"
+            className="inline-flex items-center gap-1.5 text-[#0369A1] dark:text-[#06B6D4] hover:text-foreground dark:hover:text-white transition-colors cursor-pointer text-xs sm:text-sm font-medium"
           >
             {areAllExpanded ? (
               <>
@@ -81,11 +81,11 @@ export function FaqAccordionList({
           })}
         </div>
       ) : (
-        <div className="w-full py-16 px-6 text-center bg-[#0C1A29] border border-[#5EC2F0]/16 rounded-2xl">
-          <div className="w-14 h-14 rounded-full bg-white/5 border border-[#5EC2F0]/20 flex items-center justify-center text-[#06B6D4] mx-auto mb-4">
+        <div className="w-full py-16 px-6 text-center bg-white dark:bg-[#0C1A29] border border-[#103A5E]/14 dark:border-[#5EC2F0]/16 rounded-2xl">
+          <div className="w-14 h-14 rounded-full bg-[#EEF4F9] dark:bg-white/5 border border-[#103A5E]/14 dark:border-[#5EC2F0]/20 flex items-center justify-center text-[#0587CA] dark:text-[#06B6D4] mx-auto mb-4">
             <Search className="w-6 h-6" />
           </div>
-          <h3 className="text-xl font-display font-bold text-white mb-2">
+          <h3 className="text-xl font-display font-bold text-foreground mb-2">
             No matching questions found
           </h3>
           <p className="text-primary-text text-sm max-w-md mx-auto mb-6">

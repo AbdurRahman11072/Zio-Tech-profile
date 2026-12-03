@@ -91,7 +91,7 @@ export function AboutIntroSection({ initialStats }: AboutIntroSectionProps = {})
   return (
     <div id="about" ref={sectionRef} className="w-full bg-background flex justify-center">
       <div className="w-full lg:px-10 flex flex-col items-start">
-        <h2 className="text-[#06B6D4] text-sm sm:text-base font-mono uppercase tracking-[0.14em] mb-6">
+        <h2 className="text-[#0369A1] dark:text-[#06B6D4] text-sm sm:text-base font-mono uppercase tracking-[0.14em] mb-6">
           [ who_we_are.md — About ZIO TECH LIMITED ]
         </h2>
 
@@ -107,8 +107,8 @@ export function AboutIntroSection({ initialStats }: AboutIntroSectionProps = {})
                 key={i}
                 className={`transition-[color,opacity] duration-150 ease-out font-normal ${
                   isRevealed
-                    ? "text-slate-100 opacity-100"
-                    : "text-slate-500 opacity-35"
+                    ? "text-[#10192B] dark:text-slate-100 opacity-100"
+                    : "text-slate-400 dark:text-slate-500 opacity-45 dark:opacity-35"
                 }`}
               >
                 {character}

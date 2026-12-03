@@ -1,11 +1,11 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { Briefcase, MapPin } from "lucide-react";
 import { PrimaryButton } from "@/components/ui/primary-button";
 import { FooterSocial } from "@/components/layout/footer/footer-social";
+import { ZioLogo } from "@/components/ui/zio-logo";
 import { CAREER_OPENINGS } from "@/data/career.data";
 import { contactDetails } from "@/data/footer.data";
 
@@ -88,12 +88,12 @@ export function CareerJoinTeamSection() {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="flex flex-col items-center text-center mt-12 mb-6"
         >
-          <Image
-            src="/zio/ziotech-logo-dark.svg"
+          <ZioLogo
+            variant="full"
             alt="ZIO TECH LIMITED"
             width={160}
             height={50}
-            className="mb-4 opacity-90"
+            className="mb-4 opacity-90 object-contain"
           />
           <p className="text-primary-text text-sm sm:text-base max-w-2xl leading-relaxed mb-6">
             Technology Without Limits — Empowering organizations with end-to-end

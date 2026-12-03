@@ -151,16 +151,16 @@ export function ContactForm() {
         aria-live="polite"
         className="py-20 text-center flex flex-col items-center space-y-5"
       >
-        <div className="w-20 h-20 rounded-full bg-[#4DC9A0]/20 border border-[#4DC9A0]/40 text-[#4DC9A0] flex items-center justify-center">
+        <div className="w-20 h-20 rounded-full bg-[#0F766E]/12 dark:bg-[#4DC9A0]/20 border border-[#0F766E]/35 dark:border-[#4DC9A0]/40 text-[#0F766E] dark:text-[#4DC9A0] flex items-center justify-center">
           <Check className="w-10 h-10 stroke-[3]" />
         </div>
-        <h3 className="text-2xl sm:text-3xl font-display font-bold text-white">
+        <h3 className="text-2xl sm:text-3xl font-display font-bold text-foreground">
           Consultation Request Received
         </h3>
-        <p className="text-slate-300 max-w-md text-sm sm:text-base leading-relaxed">
-          Thank you, <strong className="text-white">{lastSubmittedInfo.name}</strong>.
+        <p className="text-[#475569] dark:text-slate-300 max-w-md text-sm sm:text-base leading-relaxed">
+          Thank you, <strong className="text-foreground">{lastSubmittedInfo.name}</strong>.
           Our engineering leads will review your{" "}
-          <span className="text-[#5EC2F0]">{lastSubmittedInfo.scope}</span> scope
+          <span className="text-[#0369A1] dark:text-[#5EC2F0]">{lastSubmittedInfo.scope}</span> scope
           and respond with concrete next steps—not a sales pitch.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
@@ -176,7 +176,7 @@ export function ContactForm() {
           <button
             type="button"
             onClick={() => setSubmitted(false)}
-            className="px-5 py-3 rounded-xl bg-[#132338] hover:bg-[#1C3A5E] border border-[#5EC2F0]/20 text-slate-200 text-sm font-medium transition-colors cursor-pointer"
+            className="px-5 py-3 rounded-xl bg-[#EEF4F9] hover:bg-[#E1EDF7] dark:bg-[#132338] dark:hover:bg-[#1C3A5E] border border-[#103A5E]/15 dark:border-[#5EC2F0]/20 text-foreground text-sm font-medium transition-colors cursor-pointer"
           >
             Send Another Inquiry
           </button>
@@ -203,9 +203,9 @@ export function ContactForm() {
       <div className="space-y-1.5">
         <label
           htmlFor="zio-full-name"
-          className="text-sm md:text-[15px] font-medium text-slate-100 block"
+          className="text-sm md:text-[15px] font-medium text-foreground block"
         >
-          Full Name <span aria-hidden="true" className="text-[#06B6D4]">*</span>
+          Full Name <span aria-hidden="true" className="text-[#0587CA] dark:text-[#06B6D4]">*</span>
         </label>
         <input
           id="zio-full-name"
@@ -223,7 +223,7 @@ export function ContactForm() {
           onChange={(e) =>
             setFormData({ ...formData, fullName: e.target.value })
           }
-          className="zio-field-input w-full min-h-[48px] bg-[#07111F] border border-[#5EC2F0]/18 focus:border-[#06B6D4] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#06B6D4] rounded-[12px] px-4 py-3 text-white placeholder-slate-500 text-base transition-all"
+          className="zio-field-input w-full min-h-[48px] bg-[#F4F8FC] dark:bg-[#07111F] border border-[#103A5E]/18 dark:border-[#5EC2F0]/18 focus:border-[#0587CA] dark:focus:border-[#06B6D4] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#0587CA] dark:focus-visible:outline-[#06B6D4] rounded-[12px] px-4 py-3 text-foreground placeholder-slate-400 dark:placeholder-slate-500 text-base transition-all"
         />
         <div id="zio-name-error" className="zio-field-error">
           <AlertCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
@@ -236,11 +236,11 @@ export function ContactForm() {
         <div className="space-y-1.5">
           <label
             htmlFor="zio-email"
-            className="text-sm md:text-[15px] font-medium text-slate-100 block"
+            className="text-sm md:text-[15px] font-medium text-foreground block"
           >
-            Business Email <span aria-hidden="true" className="text-[#06B6D4]">*</span>
+            Business Email <span aria-hidden="true" className="text-[#0587CA] dark:text-[#06B6D4]">*</span>
           </label>
-          <span id="zio-email-hint" className="block text-xs text-slate-400">
+          <span id="zio-email-hint" className="block text-xs text-[#64748B] dark:text-slate-400">
             Format: name@company.com
           </span>
           <input
@@ -264,7 +264,7 @@ export function ContactForm() {
             onChange={(e) =>
               setFormData({ ...formData, email: e.target.value })
             }
-            className="zio-field-input w-full min-h-[48px] bg-[#07111F] border border-[#5EC2F0]/18 focus:border-[#06B6D4] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#06B6D4] rounded-[12px] px-4 py-3 text-white placeholder-slate-500 text-base transition-all"
+            className="zio-field-input w-full min-h-[48px] bg-[#F4F8FC] dark:bg-[#07111F] border border-[#103A5E]/18 dark:border-[#5EC2F0]/18 focus:border-[#0587CA] dark:focus:border-[#06B6D4] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#0587CA] dark:focus-visible:outline-[#06B6D4] rounded-[12px] px-4 py-3 text-foreground placeholder-slate-400 dark:placeholder-slate-500 text-base transition-all"
           />
           <div id="zio-email-error" className="zio-field-error">
             <AlertCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
@@ -275,11 +275,11 @@ export function ContactForm() {
         <div className="space-y-1.5">
           <label
             htmlFor="zio-phone"
-            className="text-sm md:text-[15px] font-medium text-slate-100 block"
+            className="text-sm md:text-[15px] font-medium text-foreground block"
           >
             Phone / WhatsApp
           </label>
-          <span id="zio-phone-hint" className="block text-xs text-slate-400">
+          <span id="zio-phone-hint" className="block text-xs text-[#64748B] dark:text-slate-400">
             Optional · Include country code
           </span>
           <input
@@ -295,14 +295,14 @@ export function ContactForm() {
             onChange={(e) =>
               setFormData({ ...formData, whatsapp: e.target.value })
             }
-            className="w-full min-h-[48px] bg-[#07111F] border border-[#5EC2F0]/18 focus:border-[#06B6D4] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#06B6D4] rounded-[12px] px-4 py-3 text-white placeholder-slate-500 text-base transition-all"
+            className="w-full min-h-[48px] bg-[#F4F8FC] dark:bg-[#07111F] border border-[#103A5E]/18 dark:border-[#5EC2F0]/18 focus:border-[#0587CA] dark:focus:border-[#06B6D4] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#0587CA] dark:focus-visible:outline-[#06B6D4] rounded-[12px] px-4 py-3 text-foreground placeholder-slate-400 dark:placeholder-slate-500 text-base transition-all"
           />
         </div>
       </div>
 
       {/* Semantic Fieldset for Service Scope Radio Pills */}
       <fieldset className="space-y-3 pt-1 border-0 p-0 m-0">
-        <legend className="text-sm md:text-[15px] font-medium text-slate-100 block mb-3">
+        <legend className="text-sm md:text-[15px] font-medium text-foreground block mb-3">
           How Can ZIO TECH Help?
         </legend>
         <div className="flex flex-wrap gap-2.5">
@@ -313,10 +313,10 @@ export function ContactForm() {
               <label
                 key={option}
                 htmlFor={radioId}
-                className={`px-4 py-2.5 min-h-[44px] inline-flex items-center rounded-[10px] text-xs sm:text-[13.5px] font-medium transition-all cursor-pointer border has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-[#06B6D4] ${
+                className={`px-4 py-2.5 min-h-[44px] inline-flex items-center rounded-[10px] text-xs sm:text-[13.5px] font-medium transition-all cursor-pointer border has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-[#0587CA] dark:has-[:focus-visible]:outline-[#06B6D4] ${
                   isSelected
-                    ? "bg-[#0587CA]/20 text-white border-[#06B6D4] shadow-[0_0_16px_rgba(6,182,212,0.2)]"
-                    : "bg-[#07111F] text-slate-300 border-[#5EC2F0]/15 hover:text-white hover:border-[#5EC2F0]/35"
+                    ? "bg-[#0587CA]/12 dark:bg-[#0587CA]/20 text-[#0369A1] dark:text-white border-[#0587CA] dark:border-[#06B6D4] shadow-[0_0_14px_rgba(5,135,202,0.16)] dark:shadow-[0_0_16px_rgba(6,182,212,0.2)]"
+                    : "bg-[#F4F8FC] dark:bg-[#07111F] text-[#475569] dark:text-slate-300 border-[#103A5E]/15 dark:border-[#5EC2F0]/15 hover:text-foreground dark:hover:text-white hover:border-[#0587CA]/40 dark:hover:border-[#5EC2F0]/35"
                 }`}
               >
                 <input
@@ -339,10 +339,10 @@ export function ContactForm() {
       <div className="space-y-1.5 pt-1">
         <label
           htmlFor="zio-details"
-          className="text-sm md:text-[15px] font-medium text-slate-100 block"
+          className="text-sm md:text-[15px] font-medium text-foreground block"
         >
           Project or Security Requirements{" "}
-          <span aria-hidden="true" className="text-[#06B6D4]">*</span>
+          <span aria-hidden="true" className="text-[#0587CA] dark:text-[#06B6D4]">*</span>
         </label>
         <textarea
           id="zio-details"
@@ -361,7 +361,7 @@ export function ContactForm() {
               productDetails: e.target.value,
             })
           }
-          className="zio-field-input w-full bg-[#07111F] border border-[#5EC2F0]/18 focus:border-[#06B6D4] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#06B6D4] rounded-[12px] px-4 py-3.5 text-white placeholder-slate-500 text-base transition-all resize-y min-h-[130px]"
+          className="zio-field-input w-full bg-[#F4F8FC] dark:bg-[#07111F] border border-[#103A5E]/18 dark:border-[#5EC2F0]/18 focus:border-[#0587CA] dark:focus:border-[#06B6D4] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#0587CA] dark:focus-visible:outline-[#06B6D4] rounded-[12px] px-4 py-3.5 text-foreground placeholder-slate-400 dark:placeholder-slate-500 text-base transition-all resize-y min-h-[130px]"
         />
         <div id="zio-details-error" className="zio-field-error">
           <AlertCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />

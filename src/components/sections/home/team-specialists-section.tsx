@@ -17,12 +17,12 @@ export function TeamSpecialistsSection() {
         transition={{ duration: 0.6 }}
         className="text-center max-w-3xl mx-auto"
       >
-        <span className="text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-3 block">
+        <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-3 block">
           [ Our Team ]
         </span>
-        <h2 className="font-display font-bold text-white text-3xl md:text-4xl lg:text-[42px] text-center tracking-tight">
+        <h2 className="font-display font-bold text-foreground text-3xl md:text-4xl lg:text-[42px] text-center tracking-tight">
           Meet the People Behind{" "}
-          <span className="font-serif italic font-normal text-[#5EC2F0]">
+          <span className="font-serif italic font-normal text-[#0587CA] dark:text-[#5EC2F0]">
             ZIO TECH.
           </span>
         </h2>

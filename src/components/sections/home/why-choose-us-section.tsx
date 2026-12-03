@@ -19,12 +19,12 @@ export function WhyChooseUsSection() {
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         className="flex flex-col items-center text-center mb-12 md:mb-16"
       >
-        <span className="text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-3">
+        <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-3">
           [ Why ZIO TECH? ]
         </span>
-        <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display text-white tracking-tight leading-[1.15] text-center">
+        <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display text-foreground tracking-tight leading-[1.15] text-center">
           <span className="font-bold">What Working With Us </span>
-          <span className="italic font-serif font-normal text-[#5EC2F0]">
+          <span className="italic font-serif font-normal text-[#0587CA] dark:text-[#5EC2F0]">
             Actually Looks Like.
           </span>
         </h2>

@@ -56,12 +56,12 @@ export function EngagementFinderSection() {
         transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
         className="text-center max-w-3xl mx-auto mb-12 md:mb-16"
       >
-        <span className="text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-3 block">
+        <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-sm sm:text-base uppercase tracking-[0.14em] mb-3 block">
           [ Not Sure Where To Start? ]
         </span>
-        <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display font-bold text-white tracking-tight leading-[1.18]">
+        <h2 className="text-3xl md:text-4xl lg:text-[42px] font-display font-bold text-foreground tracking-tight leading-[1.18]">
           Tell Us{" "}
-          <span className="font-serif italic font-normal text-[#5EC2F0]">
+          <span className="font-serif italic font-normal text-[#0587CA] dark:text-[#5EC2F0]">
             What You Need.
           </span>
         </h2>
@@ -85,11 +85,11 @@ export function EngagementFinderSection() {
               viewport={{ once: true, margin: "-30px" }}
               transition={{ duration: 0.5, delay: idx * 0.08 }}
               onClick={(e) => handleSelectOption(e, option.scopeValue)}
-              className="group text-left rounded-2xl bg-[#0C1A29] hover:bg-[#132338] border border-[#5EC2F0]/16 hover:border-[#06B6D4]/55 p-6 flex flex-col justify-between transition-all duration-300 shadow-[0_12px_36px_rgba(3,9,18,0.55)] hover:-translate-y-1 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#06B6D4]"
+              className="group text-left rounded-2xl bg-white dark:bg-[#0C1A29] hover:bg-[#F3F8FD] dark:hover:bg-[#132338] border border-[#103A5E]/12 dark:border-[#5EC2F0]/16 hover:border-[#0587CA]/50 dark:hover:border-[#06B6D4]/55 p-6 flex flex-col justify-between transition-all duration-300 shadow-[0_10px_30px_rgba(16,58,94,0.08)] dark:shadow-[0_12px_36px_rgba(3,9,18,0.55)] hover:-translate-y-1 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#0587CA] dark:focus-visible:outline-[#06B6D4]"
             >
               <div>
                 <div
-                  className="w-12 h-12 rounded-xl flex items-center justify-center text-white mb-5 shadow-[0_8px_24px_rgba(5,135,202,0.35)]"
+                  className="w-12 h-12 rounded-xl flex items-center justify-center text-white mb-5 shadow-[0_8px_20px_rgba(5,135,202,0.28)] dark:shadow-[0_8px_24px_rgba(5,135,202,0.35)]"
                   style={{
                     background: "linear-gradient(135deg, #0587CA, #06B6D4)",
                   }}
@@ -97,7 +97,7 @@ export function EngagementFinderSection() {
                   <Icon className="w-5 h-5" />
                 </div>
 
-                <h3 className="text-lg sm:text-xl font-display font-bold text-white group-hover:text-[#5EC2F0] transition-colors">
+                <h3 className="text-lg sm:text-xl font-display font-bold text-foreground group-hover:text-[#0587CA] dark:group-hover:text-[#5EC2F0] transition-colors">
                   {option.title}
                 </h3>
 
@@ -106,7 +106,7 @@ export function EngagementFinderSection() {
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-[#5EC2F0]/12 flex items-center justify-between gap-2 text-xs font-mono font-semibold text-[#4DC9A0]">
+              <div className="mt-6 pt-4 border-t border-[#103A5E]/10 dark:border-[#5EC2F0]/12 flex items-center justify-between gap-2 text-xs font-mono font-semibold text-[#0F766E] dark:text-[#4DC9A0]">
                 <span>{option.serviceLabel}</span>
                 <ArrowUpRight className="w-4 h-4 shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </div>
@@ -116,12 +116,12 @@ export function EngagementFinderSection() {
       </div>
 
       {/* Fallback prompt */}
-      <div className="mt-10 text-center text-sm text-slate-300">
+      <div className="mt-10 text-center text-sm text-[#475569] dark:text-slate-300">
         Not sure which one fits?{" "}
         <Link
           href="/#contact"
           onClick={(e) => handleSectionScroll(e, "/#contact")}
-          className="text-[#06B6D4] hover:text-[#4DC9A0] font-semibold underline underline-offset-4 transition-colors"
+          className="text-[#0369A1] dark:text-[#06B6D4] hover:text-[#0F766E] dark:hover:text-[#4DC9A0] font-semibold underline underline-offset-4 transition-colors"
         >
           Talk to us and we&apos;ll help you figure it out →
         </Link>

@@ -47,12 +47,12 @@ export function BlogsHeroSection({ initialBlogs }: BlogsHeroSectionProps) {
     <div className="relative w-full">
       <div className="relative w-full pt-32 lg:pt-40 pb-14 sm:pb-18 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden select-none">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[820px] h-[360px] bg-[#06B6D4]/16 rounded-full blur-[140px]" />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#081322]/40 via-[#060D17]/80 to-[#060D17]" />
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[820px] h-[360px] bg-[#06B6D4]/12 dark:bg-[#06B6D4]/16 rounded-full blur-[140px]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#EAF2FA]/60 via-[#F7FAFC]/80 to-[#F7FAFC] dark:from-[#081322]/40 dark:via-[#060D17]/80 dark:to-[#060D17]" />
         </div>
 
         <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 text-center">
-          <span className="text-[#06B6D4] font-mono text-xs sm:text-sm uppercase tracking-[0.14em] mb-3 inline-block">
+          <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-xs sm:text-sm uppercase tracking-[0.14em] mb-3 inline-block">
             [ ZIO TECH Engineering Blog ]
           </span>
           <motion.div
@@ -61,9 +61,9 @@ export function BlogsHeroSection({ initialBlogs }: BlogsHeroSectionProps) {
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             className="text-center max-w-3xl mx-auto mb-8 sm:mb-10"
           >
-            <h1 className="text-4xl md:text-5xl lg:text-[58px] text-white font-display font-bold tracking-tight leading-[1.14]">
+            <h1 className="text-4xl md:text-5xl lg:text-[58px] text-foreground font-display font-bold tracking-tight leading-[1.14]">
               Insights on Cloud, Security{" "}
-              <span className="font-serif italic font-normal text-[#5EC2F0]">
+              <span className="font-serif italic font-normal text-[#0587CA] dark:text-[#5EC2F0]">
                 &amp; Modern Web
               </span>
             </h1>
@@ -93,14 +93,14 @@ export function BlogsHeroSection({ initialBlogs }: BlogsHeroSectionProps) {
               ))}
             </div>
           ) : (
-            <div className="text-center py-16 px-4 bg-[#0C1A29] border border-[#5EC2F0]/16 rounded-2xl mb-12">
-              <p className="text-slate-300 text-base mb-3">
+            <div className="text-center py-16 px-4 bg-white dark:bg-[#0C1A29] border border-[#103A5E]/14 dark:border-[#5EC2F0]/16 rounded-2xl mb-12">
+              <p className="text-[#475569] dark:text-slate-300 text-base mb-3">
                 No articles found matching &quot;{searchQuery}&quot;
               </p>
               <button
                 type="button"
                 onClick={() => handleSearchChange("")}
-                className="text-[#06B6D4] text-sm font-semibold hover:underline cursor-pointer"
+                className="text-[#0369A1] dark:text-[#06B6D4] text-sm font-semibold hover:underline cursor-pointer"
               >
                 Clear search query
               </button>

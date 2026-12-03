@@ -28,7 +28,7 @@ export function BlogGridCard({ post, index }: BlogGridCardProps) {
         href={`/blogs/${post.slug}`}
         className="block w-full focus-visible:outline-2 focus-visible:outline-[#06B6D4] rounded-2xl"
       >
-        <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#0C1A29] border border-[#5EC2F0]/18 shadow-[0_12px_36px_rgba(3,9,18,0.55)] group-hover:shadow-[0_20px_50px_rgba(6,182,212,0.18)] group-hover:border-[#06B6D4]/50 transition-all duration-500">
+        <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-white dark:bg-[#0C1A29] border border-[#103A5E]/14 dark:border-[#5EC2F0]/18 shadow-[0_10px_28px_rgba(16,58,94,0.09)] dark:shadow-[0_12px_36px_rgba(3,9,18,0.55)] group-hover:shadow-[0_18px_40px_rgba(5,135,202,0.16)] dark:group-hover:shadow-[0_20px_50px_rgba(6,182,212,0.18)] group-hover:border-[#0587CA]/50 dark:group-hover:border-[#06B6D4]/50 transition-all duration-500">
           <Image
             src={post.image}
             alt={post.alt || post.title}
@@ -42,10 +42,10 @@ export function BlogGridCard({ post, index }: BlogGridCardProps) {
         </div>
 
         <div className="pt-4">
-          <p className="text-xs font-mono text-slate-400">
+          <p className="text-xs font-mono text-[#64748B] dark:text-slate-400">
             {post.publishedAt} · {post.readingTime} · {post.author.name}
           </p>
-          <h3 className="text-white text-base sm:text-lg font-display font-bold leading-snug tracking-tight mt-1.5 group-hover:text-[#5EC2F0] transition-colors duration-200 line-clamp-2">
+          <h3 className="text-foreground text-base sm:text-lg font-display font-bold leading-snug tracking-tight mt-1.5 group-hover:text-[#0587CA] dark:group-hover:text-[#5EC2F0] transition-colors duration-200 line-clamp-2">
             {post.title}
           </h3>
         </div>

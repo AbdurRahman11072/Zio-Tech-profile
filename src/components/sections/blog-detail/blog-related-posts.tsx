@@ -30,10 +30,10 @@ export function BlogRelatedPosts({
     >
       <div className="w-full px-5 sm:px-6 lg:px-8 py-16 md:py-24">
         <div className="flex flex-col justify-center mb-10 text-center">
-          <span className="text-[#06B6D4] font-mono text-sm uppercase tracking-[0.14em] mb-3">
+          <span className="text-[#0369A1] dark:text-[#06B6D4] font-mono text-sm uppercase tracking-[0.14em] mb-3">
             [ Keep Reading ]
           </span>
-          <h2 className="font-display font-bold text-white text-3xl md:text-4xl tracking-tight">
+          <h2 className="font-display font-bold text-foreground text-3xl md:text-4xl tracking-tight">
             More Engineering Insights
           </h2>
         </div>
@@ -49,7 +49,7 @@ export function BlogRelatedPosts({
               className="group flex flex-col"
             >
               <Link href={`/blogs/${post.slug}`} className="block w-full">
-                <div className="relative w-full aspect-[16/9] rounded-xl overflow-hidden border border-[#5EC2F0]/18 bg-[#0C1A29] group-hover:border-[#06B6D4]/50 transition-all duration-300">
+                <div className="relative w-full aspect-[16/9] rounded-xl overflow-hidden border border-[#103A5E]/14 dark:border-[#5EC2F0]/18 bg-white dark:bg-[#0C1A29] group-hover:border-[#0587CA]/50 dark:group-hover:border-[#06B6D4]/50 transition-all duration-300">
                   <Image
                     src={post.image}
                     alt={post.title}
@@ -59,10 +59,10 @@ export function BlogRelatedPosts({
                   />
                 </div>
                 <div className="pt-4">
-                  <span className="text-xs font-mono text-[#4DC9A0] font-semibold">
+                  <span className="text-xs font-mono text-[#0F766E] dark:text-[#4DC9A0] font-semibold">
                     {post.category} · {post.readingTime}
                   </span>
-                  <h3 className="text-base sm:text-lg font-display font-bold text-white group-hover:text-[#5EC2F0] transition-colors line-clamp-2 mt-1">
+                  <h3 className="text-base sm:text-lg font-display font-bold text-foreground group-hover:text-[#0587CA] dark:group-hover:text-[#5EC2F0] transition-colors line-clamp-2 mt-1">
                     {post.title}
                   </h3>
                 </div>
@@ -74,7 +74,7 @@ export function BlogRelatedPosts({
         <div className="flex justify-center mt-10">
           <Link
             href="/blogs"
-            className="inline-flex items-center gap-1.5 text-base font-semibold text-[#06B6D4] hover:text-[#4DC9A0] transition-colors group"
+            className="inline-flex items-center gap-1.5 text-base font-semibold text-[#0369A1] dark:text-[#06B6D4] hover:text-[#0F766E] dark:hover:text-[#4DC9A0] transition-colors group"
           >
             <span>View All Articles</span>
             <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

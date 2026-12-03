@@ -4,7 +4,7 @@ export const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://ziotechnology.net";
 
 export const siteViewport: Viewport = {
-  themeColor: "#103A5E",
+  themeColor: "#F7FAFC",
   width: "device-width",
   initialScale: 1,
 };
